@@ -1,72 +1,88 @@
-# 👋 Fala aí, eu sou o Lauan
+<!-- HEADER -->
+<h1 align="center">👋 Olá, eu sou o Lauan</h1>
 
-💡 Designer + Dev em construção  
-🚀 Interessado em tecnologia, UX/UI e soluções criativas  
-🧠 Explorando como IA pode melhorar processos de design e desenvolvimento  
+<p align="center">
+  🎨 Designer • 💻 Dev • 🎮 Criador de Experiências
+</p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,100:7928ca&height=120&section=header"/>
+</p>
 
-## 🧩 Sobre mim
+<!-- SOBRE -->
+<h2>Sobre mim</h2>
 
-Sou alguém que curte transformar ideias em coisas reais — seja criando interfaces, resolvendo problemas com código ou pensando em experiências melhores para usuários.
+<p>
+Sou um <b>Designer e Desenvolvedor Criativo</b> apaixonado por transformar ideias em experiências digitais.
+Atualmente curso <b>Design</b> e <b>Análise e Desenvolvimento de Sistemas</b>, construindo um perfil híbrido que conecta estética e tecnologia.
+</p>
 
-Atualmente estou focado em:
-- 🎨 Design de interfaces (UI/UX)
-- 💻 Programação (principalmente lógica e fundamentos)
-- 🤖 Uso de IA como ferramenta criativa
-- 📱 Projetos de aplicativos e experiências digitais
+<p>
+Tenho experiência com <b>UI/UX, Motion Design, Front-End</b> e criação de experiências interativas — sempre pensando não só no visual, mas na <b>viabilidade real do código</b>.
+</p>
 
----
+<!-- REDES -->
+<h2>🌐 Conecte-se comigo</h2>
 
-## 🛠️ Tecnologias e Ferramentas
+<div align="left">
+  <a href="https://www.linkedin.com/in/lauangsantos">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40"/>
+  </a>
 
-- Linguagens:
-  - C (lógica de programação)
-  - *(em evolução...)*
+  <a href="https://youtube.com/@Lautino">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40"/>
+  </a>
 
-- Design:
-  - Figma
-  - Prototipação
-  - Design de produto
+  <a href="https://www.behance.net/lauangsantos">
+    <img src="https://cdn.simpleicons.org/behance/ffffff" width="52" height="40"/>
+  </a>
 
-- Outros:
-  - Git & GitHub
-  - Ferramentas de IA (ChatGPT, etc.)
+  <a href="mailto:lauangsantos@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/ffffff" width="52" height="40"/>
+  </a>
+</div>
 
----
+<!-- EXPERIÊNCIA -->
+<h2>💼 Experiência</h2>
 
-## 🚀 Projetos
+<p>
+<b>🎯 Designer @ MV</b><br>
+Criação de peças digitais, motion graphics e landing pages com foco em conversão e branding.
+</p>
 
-### 🛍️ Experiência de compra com AR (inspirado na Shein)
-Sistema pensado para reduzir devoluções de roupas usando:
-- Prova virtual
-- Escaneamento corporal
-- Visualização em realidade aumentada
+<p>
+<b>🎮 Designer @ FORJA Game Studio</b><br>
+Criação de identidade visual, direção de arte e produção para eventos como REC’n’Play.
+</p>
 
-👉 Foco: melhorar a confiança do usuário na compra
+<p>
+<b>🎥 Criador de Conteúdo (YouTube)</b><br>
+Projeto autoral com milhões de visualizações focado em edição e motion no universo Just Dance.
+</p>
 
----
+<!-- SKILLS -->
+<h2>🛠️ Habilidades</h2>
 
-## 🎯 Objetivos
+<div style="display: inline_block"><br>
+  <img align="center" alt="figma" height="30" width="40" src="https://cdn.simpleicons.org/figma/ffffff">
+  <img align="center" alt="photoshop" height="30" width="40" src="https://cdn.simpleicons.org/adobephotoshop/ffffff">
+  <img align="center" alt="aftereffects" height="30" width="40" src="https://cdn.simpleicons.org/adobeaftereffects/ffffff">
+  <img align="center" alt="html" height="30" width="40" src="https://cdn.simpleicons.org/html5/ffffff">
+  <img align="center" alt="css" height="30" width="40" src="https://cdn.simpleicons.org/css3/ffffff">
+  <img align="center" alt="js" height="30" width="40" src="https://cdn.simpleicons.org/javascript/ffffff">
+</div>
 
-- Evoluir como designer de produto
-- Aprender mais sobre desenvolvimento
-- Criar projetos que realmente resolvam problemas reais
-- Integrar IA no fluxo de trabalho de forma inteligente
+<br>
 
----
+<ul>
+  <li>UI/UX Design</li>
+  <li>Motion Design</li>
+  <li>Branding</li>
+  <li>Front-End (HTML, CSS, JS)</li>
+  <li>Experiências Interativas</li>
+</ul>
 
-## 📫 Contato
-
-- GitHub: [seu perfil aqui]
-- LinkedIn: [adicione depois]
-
----
-
-## ⚡ Curiosidade
-
-Gosto de misturar tecnologia com criatividade — não curto só "fazer funcionar", gosto de fazer sentido.
-
----
-
-⭐ Se curtir algum projeto, deixa uma estrela aí!
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7928ca,100:ff0080&height=100&section=footer"/>
+</p>
